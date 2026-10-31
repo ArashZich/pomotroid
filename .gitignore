@@ -10,3 +10,5 @@ thumbs.db
 *.cert
 .svelte-kit/
 build/
+graphify-out/
+.claude/handoff/
